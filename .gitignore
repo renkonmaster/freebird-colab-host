@@ -1,0 +1,8 @@
+*.log
+room.txt
+blender-*-linux-x64/
+scripts/
+__pycache__/
+state/
+_state/
+_guest/
